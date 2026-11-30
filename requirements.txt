@@ -1,4 +1,4 @@
-# Entorno local de rnas_preentrenadas.ipynb
+# Entorno local de los cuadernos de esta práctica.
 # Resuelto el 2026-11-30 con Python 3.10.16 en macOS arm64.
 # Python 3.11 y 3.12 tambien valen. Python 3.13 no.
 #
